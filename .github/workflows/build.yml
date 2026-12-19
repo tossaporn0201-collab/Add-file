@@ -31,7 +31,7 @@ jobs:
 
       - name: Build debug APK
         working-directory: work/HandTrackingV1
-        run: gradle assembleDebug --stacktrace
+        run: gradle assembleDebug --quiet
 
       - uses: actions/upload-artifact@v4
         with:
